@@ -1,8 +1,8 @@
-/* Service worker · Housekeeping por un día (Viajero). Versión: 20261201-1950
+/* Service worker · Housekeeping por un día (Viajero). Versión: 20261203-2311
    - Páginas y config: primero internet (así se ven las actualizaciones), si no hay señal usa la copia.
    - Fotos, íconos y fuentes: copia guardada primero.
    - Videos (.mp4): no se intervienen (los celulares los piden por partes); necesitan señal. */
-var CACHE = "hk-viajero-20261201-1950";
+var CACHE = "hk-viajero-20261203-2311";
 var NUCLEO = ["./", "./index.html", "./practica.html", "./config.js", "./viajero.js",
               "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./logo.png"];
 
